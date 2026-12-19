@@ -1,95 +1,54 @@
 
-# 👋 Hey there! Welcome to my GitHub profile.
+# Hi, I'm Hocine 👋
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2563EB&center=true&vCenter=true&width=600&lines=Software+Engineering+Student;Aspiring+C%23%2F.NET+Developer;Always+Learning+and+Building" alt="Typing SVG" />
-</p>
+💻 **Software Engineering Student** | 🚀 **Aspiring C#/.NET Developer**
 
-## 👨‍💻 About Me
+![C](https://img.shields.io/badge/-C-00599C?style=flat-square&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![C#](https://img.shields.io/badge/-C%23-512BD4?style=flat-square&logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/-.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![WinForms](https://img.shields.io/badge/-WinForms-512BD4?style=flat-square&logo=windows&logoColor=white)
+![ADO.NET](https://img.shields.io/badge/-ADO.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![SQL Server](https://img.shields.io/badge/-SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Visual Studio](https://img.shields.io/badge/-Visual%20Studio-5C2D91?style=flat-square&logo=visualstudio&logoColor=white)
 
-I'm a Software Engineering student passionate about programming, problem-solving, and building practical software applications.
+### 👨‍💻 About Me
 
-My main focus is **C#/.NET development**, while also exploring C and C++ and strengthening my understanding of software engineering principles.
+I'm a **Software Engineering student** passionate about software development, problem-solving, and building practical applications.
 
-- 🎓 Software Engineering Student.
-- 💻 Interested in Desktop Application Development.
-- 🏗️ Learning and applying Multi-Tier Architecture.
-- 🧠 Interested in writing clean, maintainable, and well-structured code.
-- 🚀 Always looking for opportunities to learn, improve, and build new projects.
+My main focus is **C#/.NET development**, particularly desktop applications using Windows Forms and database integration with SQL Server.
 
-## 🛠️ Technologies & Tools
+I also have experience working with **C and C++**, and I'm continuously improving my programming skills and understanding of software engineering concepts.
 
-### Programming Languages
+I'm particularly interested in:
+- 🏗️ Software Architecture and Multi-Tier Architecture.
+- 🧩 Object-Oriented Programming and Design Principles.
+- 🗄️ Database Design and Management.
+- 🧪 Unit Testing and Software Quality.
+- 🤝 Teamwork and collaborative software development.
 
-<p>
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />
-</p>
+**[LinkedIn](www.linkedin.com/in/hocine-farhi-5a3a66298)** . **[Facebook](https://www.facebook.com/hoooooccinne)** . **[Telegram](https://t.me/hocinefa)** . **[X](https://x.com/HocineFarhri)**
 
-### Frameworks & Development
 
-<p>
-  <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET" />
-  <img src="https://img.shields.io/badge/WinForms-512BD4?style=for-the-badge&logo=windows&logoColor=white" alt="WinForms" />
-  <img src="https://img.shields.io/badge/ADO.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="ADO.NET" />
-</p>
-
-### Database
-
-<p>
-  <img src="https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
-</p>
-
-### Tools
-
-<p>
-  <img src="https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white" alt="Visual Studio" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</p>
+---
 
 ## 🚀 Projects
 
-### Gym Management System
+- 🏋️ **[Gym Management System](https://github.com/Farhi-Hocine)** - A team project developed using C#, WinForms, and SQL Server to manage gym members, subscriptions, sports, notifications, users, and permissions.
 
-A team project developed using C#, Windows Forms, and Microsoft SQL Server.
+- 🚗 **[Driving & Vehicle License Department (DVLD)](https://github.com/Farhi-Hocine)** - A desktop application developed using C# and SQL Server to manage driving license applications, test scheduling, license renewal, replacement, detention, and release.
 
-The application provides features for managing people, members, sports, subscription types, subscriptions, notifications, users, and permissions.
-
-**Architecture:** Multi-Tier Architecture (Presentation, Business, and Data Access Layers).
-
-### Driving & Vehicle License Department (DVLD)
-
-A desktop application developed using C# and SQL Server to manage driving license services and administrative operations.
-
-The project includes local driving license applications, test scheduling, license renewal, replacement, detention, and release.
-
-**Architecture:** Multi-Tier Architecture.
+---
 
 ## 📚 Currently Learning
 
 - Improving my C# and .NET development skills.
-- Writing clean and maintainable code.
-- Software Design Principles and Architecture.
-- Unit Testing and software quality.
-- Building more practical projects.
-
-## 🤝 Connect With Me
-
-I'm always interested in connecting with fellow developers, exchanging knowledge, and learning from others.
-
-<p>
-  <a href="https://github.com/Farhi-Hocine">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://www.linkedin.com/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-</p>
+- Writing clean, maintainable, and reusable code.
+- Exploring software design principles and architecture.
+- Learning more about software testing and best practices.
 
 ---
 
-<p align="center">
-  <i>"Learning by building, improving by practicing."</i>
-</p>
+> *Keep learning, keep building, and keep improving.*
