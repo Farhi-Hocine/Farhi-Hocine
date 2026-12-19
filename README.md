@@ -29,7 +29,7 @@ I'm particularly interested in:
 - 🧪 Unit Testing and Software Quality.
 - 🤝 Teamwork and collaborative software development.
 
-**[LinkedIn](www.linkedin.com/in/hocine-farhi-5a3a66298)** . **[Facebook](https://www.facebook.com/hoooooccinne)** . **[Telegram](https://t.me/hocinefa)** . **[X](https://x.com/HocineFarhri)**
+**[LinkedIn](https://www.linkedin.com/feed/foryou/)** . **[Facebook](https://www.facebook.com/hoooooccinne)** . **[Telegram](https://t.me/hocinefa)** . **[X](https://x.com/HocineFarhri)**
 
 
 ---
