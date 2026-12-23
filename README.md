@@ -38,7 +38,7 @@ I'm particularly interested in:
 
 - 🏋️ **[Gym Management System](https://github.com/Farhi-Hocine)** - A team project developed using C#, WinForms, and SQL Server to manage gym members, subscriptions, sports, notifications, users, and permissions.
 
-- 🚗 **[Driving & Vehicle License Department (DVLD)](https://github.com/Farhi-Hocine)** - A desktop application developed using C# and SQL Server to manage driving license applications, test scheduling, license renewal, replacement, detention, and release.
+- 🚗 **[Driving & Vehicle License Department (DVLD)](https://github.com/Farhi-Hocine/Driving-License-Management-System-First-Version)** - A desktop application developed using C# and SQL Server to manage driving license applications, test scheduling, license renewal, replacement, detention, and release.
 
 ---
 
